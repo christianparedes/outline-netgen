@@ -21,6 +21,7 @@ import CheckboxItem from "./CheckboxItem";
 import CheckboxList from "./CheckboxList";
 import CodeBlock from "./CodeBlock";
 import CodeFence from "./CodeFence";
+import DateBadge from "./DateBadge";
 import Doc from "./Doc";
 import Embed from "./Embed";
 import Emoji from "./Emoji";
@@ -37,6 +38,7 @@ import Notice from "./Notice";
 import OrderedList from "./OrderedList";
 import Paragraph from "./Paragraph";
 import SimpleImage from "./SimpleImage";
+import StatusBadge from "./StatusBadge";
 import Table from "./Table";
 import TableCell from "./TableCell";
 import TableHeader from "./TableHeader";
@@ -56,6 +58,8 @@ export const inlineExtensions: Nodes = [
   Doc,
   Paragraph,
   Emoji,
+  DateBadge,
+  StatusBadge,
   Text,
   SimpleImage,
   Link,

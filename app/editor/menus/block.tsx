@@ -197,6 +197,20 @@ export default function blockMenuItems(
       icon: <CalendarIcon />,
     },
     {
+      name: "date_badge",
+      title: "Date Picker",
+      keywords: "datepicker calendar date badge",
+      icon: <CalendarIcon />,
+      attrs: { date: new Date().toISOString().split("T")[0] },
+    },
+    {
+      name: "status_badge",
+      title: "Status Badge",
+      keywords: "status badge todo progress done",
+      icon: <DoneIcon />,
+      attrs: { status: "todo" },
+    },
+    {
       name: "separator",
     },
     {

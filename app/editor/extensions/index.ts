@@ -3,6 +3,7 @@ import type Mark from "@shared/editor/marks/Mark";
 import type Node from "@shared/editor/nodes/Node";
 import BlockMenuExtension from "~/editor/extensions/BlockMenu";
 import ClipboardTextSerializer from "~/editor/extensions/ClipboardTextSerializer";
+import DateMenuExtension from "~/editor/extensions/DateMenu";
 import DiagramsExtension from "@shared/editor/extensions/Diagrams";
 import EmojiMenuExtension from "~/editor/extensions/EmojiMenu";
 import FindAndReplaceExtension from "~/editor/extensions/FindAndReplace";
@@ -13,6 +14,7 @@ import PasteHandler from "~/editor/extensions/PasteHandler";
 import PreventTab from "~/editor/extensions/PreventTab";
 import SelectionToolbarExtension from "~/editor/extensions/SelectionToolbar";
 import SmartText from "~/editor/extensions/SmartText";
+import StatusMenuExtension from "~/editor/extensions/StatusMenu";
 
 type Nodes = (typeof Node | typeof Mark | typeof Extension)[];
 
@@ -24,6 +26,8 @@ export const withUIExtensions = (nodes: Nodes) => [
   BlockMenuExtension,
   EmojiMenuExtension,
   MentionMenuExtension,
+  DateMenuExtension,
+  StatusMenuExtension,
   FindAndReplaceExtension,
   HoverPreviewsExtension,
   SelectionToolbarExtension,
